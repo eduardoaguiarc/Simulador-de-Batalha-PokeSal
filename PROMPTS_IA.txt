@@ -1,0 +1,96 @@
+================================================================================
+REGISTRO INTEGRAL DE PROMPTS UTILIZADOS NO PROJETO (FASES 01, 02 E 03)
+Projeto: Pokésal — Simulador de Batalha (Simulador-de-Batalha-PokeSal)
+Instituição: Universidade Católica do Salvador (UCSal)
+Equipe: Eduardo Campos Aguiar e Adilson França Gomes Júnior
+Última atualização: 26/11/2026
+Política atendida: Uso restrito a até 10% da carga total de trabalho, limitado
+exclusivamente à correção ortográfica e gramatical de documentação de texto.
+Declaração vinculada: AI_DECLARATION.md
+================================================================================
+--------------------------------------------------------------------------------
+[P-03] FASE 03 — Correção ortográfica da documentação das novas regras de negócio
+Arquivos alvo:
+- Simulador-de-Batalha-PokeSal-main/docs/sonarqube/FASE-03.md
+- README.md (atualização da Fase 03)
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Corrija somente eventuais erros de ortografia, acentuação, crase e pontuação
+nos textos em Markdown abaixo sobre a Fase 03 do projeto Pokésal. Não altere
+nenhuma fórmula, porcentagem (6,25%, 1,5, 15%, 10%, 5%), horário (06:00, 18:00,
+America/Bahia) nem identificadores de código Java como Golpe.precisao,
+GeradorAleatorio, ServicoTerrenoClimatico, ResultadoBatalha, EventoBatalha e
+resultados.csv:
+[texto autoral de FASE-03.md e trechos atualizados do README.md]"
+
+--------------------------------------------------------------------------------
+[P-04] FASE 03 — Revisão ortográfica do relatório comparativo do SonarQube
+Arquivo alvo: Simulador-de-Batalha-PokeSal-main/docs/sonarqube/RELATORIO.md
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Revise apenas a ortografia e a concordância gramatical do relatório comparativo
+do SonarQube entre a Fase 02 e a Fase 03 abaixo. Preserve integralmente todos
+os números das métricas, códigos de regras do SonarQube (java:S106, java:S5778,
+java:S107, java:S3358, java:S1144, java:S112, java:S2184), nomes de classes
+Java e links relativos em Markdown:
+[texto autoral de Simulador-de-Batalha-PokeSal-main/docs/sonarqube/RELATORIO.md]"
+
+--------------------------------------------------------------------------------
+[P-05] FASE 03 — Correção ortográfica dos documentos de testes, matriz e bugs
+Arquivos alvo:
+- Simulador-de-Batalha-PokeSal-main/docs/testes/RELATORIO-TESTES.md
+- Simulador-de-Batalha-PokeSal-main/docs/testes/MATRIZ-RASTREABILIDADE.md
+- Simulador-de-Batalha-PokeSal-main/docs/testes/FASE-03-MOCKITO-JACOCO.md
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Realize estritamente a revisão ortográfica, de acentuação e de pontuação dos
+textos de documentação de testes, justificativa de mocks e registro de bugs
+abaixo. Não crie conteúdo técnico novo e não modifique nenhum nome de classe de
+teste, método JUnit 5, anotação Mockito (@Mock, @InjectMocks, InOrder,
+ArgumentCaptor), identificador de requisito (RF, RE, RI, RA03) ou valor de
+cobertura do JaCoCo:
+[textos autorais de RELATORIO-TESTES.md, MATRIZ-RASTREABILIDADE.md e
+FASE-03-MOCKITO-JACOCO.md]"
+
+--------------------------------------------------------------------------------
+[P-06] FASE 03 — Revisão ortográfica da documentação da suíte mínima e diagramas
+Arquivos alvo:
+- Simulador-de-Batalha-PokeSal-main/docs/testes/SUITE-MINIMA.md
+- docs/diagramas_sequencia.md
+- Simulador-de-Batalha-PokeSal-main/docs/diagramas/FASE-03.md
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Verifique apenas a ortografia e a pontuação das descrições textuais em
+português nos arquivos Markdown abaixo (resumo da suíte mínima de 19 testes e
+observações textuais dos diagramas de sequência da Fase 03). Não altere blocos
+Mermaid, comandos PowerShell/Maven nem nomes de métodos e classes Java:
+[trechos textuais autorais de SUITE-MINIMA.md, docs/diagramas_sequencia.md e
+docs/diagramas/FASE-03.md]"
+
+--------------------------------------------------------------------------------
+[P-07] FASE 03 — Revisão ortográfica de atas e relatório de entrega da dupla
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Corrija exclusivamente erros ortográficos, de acentuação e de pontuação nos
+textos curtos abaixo referentes à ata de reunião e ao resumo de atividades de
+cada integrante da dupla na Fase 03, mantendo exatamente a divisão real de
+tarefas realizada por cada membro:
+[texto autoral da ata e do relatório de entrega]"
+
+--------------------------------------------------------------------------------
+[P-08] FASE 03 — Maven Dependencies
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Quais dependências eu utilizo para configurar corretamente o JUnit e o Mockito
+ via pom.xml?"
+
+--------------------------------------------------------------------------------
+[P-09] FASE 03 — Suporte na configuração e uso do SonarQube
+--------------------------------------------------------------------------------
+Prompt utilizado:
+"Como configurar e usar o SonarQube localmente em um projeto Java com Maven,
+integrando o sonar-maven-plugin, o sonar-project.properties e o relatório de
+cobertura do JaCoCo?"
+================================================================================
+FIM DO REGISTRO DE PROMPTS
+================================================================================
